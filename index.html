@@ -73,13 +73,6 @@ html,body{width:100%;min-height:100%;background:linear-gradient(135deg,#1a0a2e 0
   </div>
   <button id="start-btn">시작</button>
   <div id="hint">그림을 밀어 같은 그림 3개를 맞추세요</div>
-  <div class="sec toy-card">
-    <a class="toy-one" id="toyLink" href="https://link.coupang.com/a/jx3Yg2jrwq" target="_blank" rel="noopener sponsored">
-      <span class="toy-emoji">🪶🧸🐭</span>
-      <span class="toy-label">장난감</span>
-    </a>
-    <p class="notice">이 게시물은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.</p>
-  </div>
 <p class="cr">© 2026 일문일도 · 무단 복제·재배포 금지</p>
   <div class="sec about">
     <h2>냥이네 동물 맞추기 소개</h2>
@@ -286,7 +279,6 @@ function drawParts(dt){
   ctx.globalAlpha=1;parts=parts.filter(p=>p.l>0);
 }
 let time=20,msg='',msgT=0;
-document.querySelectorAll('.toy-emoji').forEach(el=>{el.textContent='';for(const t of [2,1,3]){const c=sprite(t,40);c.style.cssText='width:40px;height:40px;margin:0 3px';el.appendChild(c);}});
 let board,score=0,level=1,moves=0,goal=0,running=false,busy=false,sel=null,raf,lastTime,gameId=0;
 let best=0,bestAtStart=0;
 try{best=parseInt(localStorage.getItem('nyang_match2_best')||'0')||0;}catch(e){}
